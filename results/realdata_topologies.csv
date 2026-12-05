@@ -1,0 +1,6 @@
+topology,edges,spearman_rho,kendall_tau_b,ndcg_top_10pct
+complete,55,0.502168,0.396049,0.663772
+correlation_threshold_0.25,16,0.518792,0.409352,0.685998
+maximum_spanning_tree,10,0.496622,0.390931,0.676146
+ring,11,0.456968,0.358624,0.636350
+star,10,0.348652,0.271465,0.579442

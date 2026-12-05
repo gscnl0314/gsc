@@ -1,0 +1,7 @@
+contrast,metric,mean_difference,normal_95pct_ci_low,normal_95pct_ci_high,positive_replications,replications
+GGG-MADM minus Grey TOPSIS,spearman_rho,0.016947,0.016261,0.017633,30,30
+GGG-MADM minus Grey TOPSIS,kendall_tau_b,0.058159,0.056405,0.059913,30,30
+GGG-MADM minus Grey TOPSIS,ndcg_top_10pct,0.006043,0.005124,0.006962,30,30
+GGG-MADM minus Fuzzy-graph one-step MADM,spearman_rho,0.005920,0.005712,0.006128,30,30
+GGG-MADM minus Fuzzy-graph one-step MADM,kendall_tau_b,0.024332,0.023663,0.025001,30,30
+GGG-MADM minus Fuzzy-graph one-step MADM,ndcg_top_10pct,0.002835,0.002290,0.003379,29,30

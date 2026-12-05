@@ -1,0 +1,2 @@
+test,mean_kendall_tau,minimum_kendall_tau,mean_pairwise_reversal_rate,maximum_pairwise_reversal_rate
+100 random 80% alternative subsets,0.988558,0.964717,0.005721,0.017641

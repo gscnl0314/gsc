@@ -1,0 +1,4 @@
+method,replications,mean_spearman_rho,sd_spearman_rho,mean_kendall_tau_b,sd_kendall_tau_b,mean_ndcg_top_10pct,sd_ndcg_top_10pct
+Grey TOPSIS,30,0.974493,0.002096,0.863031,0.005324,0.989969,0.002845
+Fuzzy-graph one-step MADM,30,0.985520,0.001028,0.896858,0.003362,0.993178,0.001693
+GGG-MADM,30,0.991440,0.000673,0.921190,0.002733,0.996012,0.001277

@@ -1,0 +1,2 @@
+alternatives_per_replication,attributes,replications,seed_range,vertex_components,vertex_half_span_distribution,component_weights,graph,theta,lambda,eta,target,target_noise_sd
+600,8,30,3000-3029,2,"Uniform(0.02,0.10)","(0.5,0.5)",8-cycle plus four opposite-node chords (12 edges),0.5,0.5,0.6,0.75 propagated latent performance + 0.25 propagated certainty,0.005

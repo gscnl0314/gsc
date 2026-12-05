@@ -1,0 +1,4 @@
+endpoint_perturbation,draws,unchanged_full_order,unchanged_rate,minimum_adjacent_gap
+±0.005,1000,995,0.9950,0.000126
+±0.010,1000,889,0.8890,0.000014
+±0.020,1000,746,0.7460,0.000005

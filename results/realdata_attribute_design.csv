@@ -1,0 +1,12 @@
+attribute,benefit_after_orientation,original_direction,calibration_spearman_after_orientation,attribute_weight
+fixed acidity,yes,benefit,0.135776,0.058160
+volatile acidity,yes,cost,0.392358,0.168066
+citric acid,yes,benefit,0.222543,0.095326
+residual sugar,yes,benefit,0.036769,0.015750
+chlorides,yes,cost,0.190720,0.081695
+free sulfur dioxide,yes,cost,0.069486,0.029764
+total sulfur dioxide,yes,cost,0.201882,0.086476
+density,yes,cost,0.173164,0.074174
+pH,yes,cost,0.043857,0.018786
+sulphates,yes,benefit,0.383063,0.164084
+alcohol,yes,benefit,0.484928,0.207718
